@@ -1,0 +1,4394 @@
+{
+"01-01": {
+"titre": "Adieu ma concubine",
+"annee": 1993,
+"couleur": "#ba1203",
+"palette": [
+"#ba1203",
+"#c28e63",
+"#1d1a1a",
+"#813920",
+"#1b784e"
+]
+},
+"01-02": {
+"titre": "Le Vent du Sud",
+"annee": 1975,
+"couleur": "#eb3013",
+"palette": [
+"#030303",
+"#eb3013",
+"#e7d6c6",
+"#595740",
+"#d0b53c"
+]
+},
+"01-03": {
+"titre": "Escape game",
+"annee": 2019,
+"couleur": "#c14a2d",
+"palette": [
+"#2c1c23",
+"#19456a",
+"#76adb4",
+"#c14a2d",
+"#806bae"
+]
+},
+"01-04": {
+"titre": "Opération Fortune : Ruse de guerre",
+"annee": 2023,
+"couleur": "#917550",
+"palette": [
+"#030208",
+"#171d3d",
+"#4b3f3a",
+"#917550",
+"#d4c4af"
+]
+},
+"01-05": {
+"titre": "La Balade sauvage",
+"annee": 1974,
+"couleur": "#f4b931",
+"palette": [
+"#6f3c0e",
+"#170503",
+"#472109",
+"#b16315",
+"#f4b931"
+]
+},
+"01-06": {
+"titre": "Angel Guts - Red classroom",
+"annee": 1979,
+"couleur": "#b6474a",
+"palette": [
+"#1b1928",
+"#e6e6e5",
+"#4d5568",
+"#9f9ca2",
+"#b6474a"
+]
+},
+"01-07": {
+"titre": "L'Homme au million",
+"annee": 1954,
+"couleur": "#dabd65",
+"palette": [
+"#dabd65",
+"#bba088",
+"#222d34",
+"#65543d",
+"#184ecc"
+]
+},
+"01-08": {
+"titre": "Les Octonauts et la ceinture de feu",
+"annee": 2021,
+"couleur": "#e7ac4e",
+"palette": [
+"#d4d5d0",
+"#43555a",
+"#ca683a",
+"#4aa7b0",
+"#e7ac4e"
+]
+},
+"01-09": {
+"titre": "Au gré du vent",
+"annee": 2025,
+"couleur": "#dd9752",
+"palette": [
+"#ad6033",
+"#dd9752",
+"#522111",
+"#a37d76",
+"#fbe398"
+]
+},
+"01-10": {
+"titre": "Európa nem válaszol",
+"annee": 1941,
+"couleur": "#e59843",
+"palette": [
+"#3b2f39",
+"#96abbf",
+"#8d3224",
+"#c28b74",
+"#e59843"
+]
+},
+"01-11": {
+"titre": "Jamais sans ma fille",
+"annee": 1991,
+"couleur": "#db2115",
+"palette": [
+"#db2115",
+"#d58833",
+"#2a1712",
+"#f6e0dd",
+"#49b8df"
+]
+},
+"01-12": {
+"titre": "Next Friday",
+"annee": 2000,
+"couleur": "#e02929",
+"palette": [
+"#9fafc0",
+"#272d33",
+"#cba763",
+"#2c83bc",
+"#e02929"
+]
+},
+"01-13": {
+"titre": "Les Nuits avec mon ennemi",
+"annee": 1991,
+"couleur": "#be6129",
+"palette": [
+"#0d080c",
+"#be6129",
+"#cba073",
+"#772711",
+"#b5b7c1"
+]
+},
+"01-14": {
+"titre": "Coach Carter",
+"annee": 2005,
+"couleur": "#f2a124",
+"palette": [
+"#dc5e17",
+"#f2a124",
+"#8a2e15",
+"#f7dc98",
+"#2b0c06"
+]
+},
+"01-15": {
+"titre": "Le Dragon-Génie",
+"annee": 2021,
+"couleur": "#d63b70",
+"palette": [
+"#e4e4f4",
+"#d63b70",
+"#ac7c77",
+"#a262ac",
+"#9f8cba"
+]
+},
+"01-16": {
+"titre": "Témoin à louer",
+"annee": 2015,
+"couleur": "#e6232c",
+"palette": [
+"#e6232c",
+"#151110",
+"#d3d1d4",
+"#d59f8a",
+"#7a433a"
+]
+},
+"01-17": {
+"titre": "Qui suis-je ?",
+"annee": 1998,
+"couleur": "#4289bb",
+"palette": [
+"#1a2129",
+"#dadadf",
+"#4289bb",
+"#235072",
+"#7f686a"
+]
+},
+"01-18": {
+"titre": "Les Enfants du péché",
+"annee": 2014,
+"couleur": "#b82c22",
+"palette": [
+"#0a0706",
+"#b82c22",
+"#54231d",
+"#e5d8d7",
+"#af8b89"
+]
+},
+"01-19": {
+"titre": "Tremors",
+"annee": 1990,
+"couleur": "#f4ba13",
+"palette": [
+"#110d0c",
+"#3f302e",
+"#f4ba13",
+"#a58579",
+"#e66b0a"
+]
+},
+"01-20": {
+"titre": "Ya bon les blancs",
+"annee": 1988,
+"couleur": "#db7b2b",
+"palette": [
+"#d8dcdb",
+"#db7b2b",
+"#1b110c",
+"#864f32",
+"#d05579"
+]
+},
+"01-21": {
+"titre": "Sauvée par Amour",
+"annee": 2022,
+"couleur": "#c95731",
+"palette": [
+"#1a0502",
+"#c56e94",
+"#72200f",
+"#c95731",
+"#f6bb9b"
+]
+},
+"01-22": {
+"titre": "The Sadness",
+"annee": 2021,
+"couleur": "#b9222f",
+"palette": [
+"#1a0d0c",
+"#4c131c",
+"#841b2b",
+"#b9222f",
+"#dcc8ca"
+]
+},
+"01-23": {
+"titre": "Une Nuit Au Zoo",
+"annee": 2025,
+"couleur": "#b424d0",
+"palette": [
+"#b424d0",
+"#4d5b7e",
+"#3c1b86",
+"#589b75",
+"#79e96d"
+]
+},
+"01-24": {
+"titre": "Bobby, seul contre tous",
+"annee": 2009,
+"couleur": "#cc7b36",
+"palette": [
+"#eaba72",
+"#20150e",
+"#84553a",
+"#f0e4c2",
+"#cc7b36"
+]
+},
+"01-25": {
+"titre": "Barbie et le secret des sirènes",
+"annee": 2010,
+"couleur": "#2f9bce",
+"palette": [
+"#5dc0d4",
+"#2f9bce",
+"#bfdddd",
+"#e4bb79",
+"#bc727b"
+]
+},
+"01-26": {
+"titre": "Possa Poder",
+"annee": 2022,
+"couleur": "#f2984f",
+"palette": [
+"#823b3e",
+"#472932",
+"#bd513b",
+"#f2984f",
+"#b08d8c"
+]
+},
+"01-27": {
+"titre": "T2 Trainspotting",
+"annee": 2017,
+"couleur": "#fe5002",
+"palette": [
+"#fe5002",
+"#110202",
+"#6c1c07",
+"#b13408",
+"#3b0d05"
+]
+},
+"01-28": {
+"titre": "Gakuen Tokusou Hikaruon",
+"annee": 1987,
+"couleur": "#d52727",
+"palette": [
+"#1c1217",
+"#ddd1cf",
+"#665c83",
+"#742d29",
+"#d52727"
+]
+},
+"01-29": {
+"titre": "Elle est trop bien",
+"annee": 1999,
+"couleur": "#e67d29",
+"palette": [
+"#150b07",
+"#e67d29",
+"#d59978",
+"#9d563b",
+"#7f3784"
+]
+},
+"01-30": {
+"titre": "CJ7",
+"annee": 2008,
+"couleur": "#e5a728",
+"palette": [
+"#0c0803",
+"#443512",
+"#915416",
+"#e5a728",
+"#d7c884"
+]
+},
+"01-31": {
+"titre": "Warm Bodies",
+"annee": 2013,
+"couleur": "#df1d25",
+"palette": [
+"#df1d25",
+"#5c342e",
+"#9e272b",
+"#404247",
+"#d3ab8e"
+]
+},
+"02-01": {
+"titre": "Fog",
+"annee": 1980,
+"couleur": "#0c70a3",
+"palette": [
+"#010742",
+"#000005",
+"#7ec0d1",
+"#0b3874",
+"#0c70a3"
+]
+},
+"02-02": {
+"titre": "Danny the Dog",
+"annee": 2005,
+"couleur": "#eaba05",
+"palette": [
+"#eaba05",
+"#131211",
+"#917117",
+"#720b0b",
+"#8e8e8e"
+]
+},
+"02-03": {
+"titre": "L'Incroyable Voyage",
+"annee": 1993,
+"couleur": "#1ba8e7",
+"palette": [
+"#1ba8e7",
+"#6a745c",
+"#2b362e",
+"#dcd7c7",
+"#cc9562"
+]
+},
+"02-04": {
+"titre": "Vidéodrome",
+"annee": 1983,
+"couleur": "#082fb6",
+"palette": [
+"#082fb6",
+"#2f72e6",
+"#1b51d3",
+"#4594f1",
+"#2e2a33"
+]
+},
+"02-05": {
+"titre": "Peter Pan",
+"annee": 1953,
+"couleur": "#174fa3",
+"palette": [
+"#174fa3",
+"#5e9fdd",
+"#a9875a",
+"#301e18",
+"#215517"
+]
+},
+"02-06": {
+"titre": "New Gods : Nezha Reborn",
+"annee": 2021,
+"couleur": "#e13a20",
+"palette": [
+"#261317",
+"#842323",
+"#e13a20",
+"#f49557",
+"#493f6e"
+]
+},
+"02-07": {
+"titre": "Pierre Lapin",
+"annee": 2018,
+"couleur": "#d04509",
+"palette": [
+"#d04509",
+"#f17e15",
+"#711e0b",
+"#2c384b",
+"#ab8c67"
+]
+},
+"02-08": {
+"titre": "Lego Batman, le film",
+"annee": 2017,
+"couleur": "#eacb0c",
+"palette": [
+"#eacb0c",
+"#af8114",
+"#3b2d30",
+"#958664",
+"#6c39a2"
+]
+},
+"02-09": {
+"titre": "Mort sur le Nil",
+"annee": 2022,
+"couleur": "#cc652f",
+"palette": [
+"#150b11",
+"#3b1210",
+"#7e311d",
+"#cc652f",
+"#e8b453"
+]
+},
+"02-10": {
+"titre": "Le Mytho",
+"annee": 2011,
+"couleur": "#1d82c0",
+"palette": [
+"#e5dbd3",
+"#ca9978",
+"#1d82c0",
+"#95b5da",
+"#5c4534"
+]
+},
+"02-11": {
+"titre": "Un jour sans fin",
+"annee": 1993,
+"couleur": "#0e71f8",
+"palette": [
+"#c2a8af",
+"#392d22",
+"#d1816a",
+"#68b8fd",
+"#0e71f8"
+]
+},
+"02-12": {
+"titre": "Sonic, le film",
+"annee": 2020,
+"couleur": "#1440b9",
+"palette": [
+"#a3afca",
+"#2e272f",
+"#a76e54",
+"#4b70bb",
+"#1440b9"
+]
+},
+"02-13": {
+"titre": "Emma.",
+"annee": 2020,
+"couleur": "#d1a021",
+"palette": [
+"#869281",
+"#cfdee0",
+"#2f2d26",
+"#d1a021",
+"#795217"
+]
+},
+"02-14": {
+"titre": "Aşk Sadece Bir An",
+"annee": 2025,
+"couleur": "#e57a3e",
+"palette": [
+"#f8d482",
+"#e57a3e",
+"#8b3821",
+"#411819",
+"#f2eee7"
+]
+},
+"02-15": {
+"titre": "Super Troopers",
+"annee": 2001,
+"couleur": "#0f739c",
+"palette": [
+"#b9d5e4",
+"#a27f5a",
+"#52a3c4",
+"#0f739c",
+"#262115"
+]
+},
+"02-16": {
+"titre": "Love, Simon",
+"annee": 2018,
+"couleur": "#dd2844",
+"palette": [
+"#dd2844",
+"#181239",
+"#3b3a69",
+"#833d56",
+"#d39694"
+]
+},
+"02-17": {
+"titre": "Footloose",
+"annee": 1984,
+"couleur": "#24b0de",
+"palette": [
+"#24b0de",
+"#8dd6ef",
+"#0a7cba",
+"#0c3475",
+"#0a1629"
+]
+},
+"02-18": {
+"titre": "Le Royaume magique",
+"annee": 2021,
+"couleur": "#d74429",
+"palette": [
+"#744727",
+"#edd292",
+"#b68b64",
+"#3b2219",
+"#d74429"
+]
+},
+"02-19": {
+"titre": "35 heures, c'est déjà trop",
+"annee": 1999,
+"couleur": "#e6cb65",
+"palette": [
+"#fefefd",
+"#f0e79e",
+"#e6cb65",
+"#ae924e",
+"#423c33"
+]
+},
+"02-20": {
+"titre": "Operación: Embajada",
+"annee": 1963,
+"couleur": "#b44e3f",
+"palette": [
+"#e7d39e",
+"#b44e3f",
+"#c7de73",
+"#7d744f",
+"#291818"
+]
+},
+"02-21": {
+"titre": "Dragon",
+"annee": 2025,
+"couleur": "#aa6b3d",
+"palette": [
+"#3c2921",
+"#aa6b3d",
+"#325459",
+"#dfbf91",
+"#51a5a9"
+]
+},
+"02-22": {
+"titre": "Cendrillon",
+"annee": 1950,
+"couleur": "#d6a44f",
+"palette": [
+"#cdd0de",
+"#190b1b",
+"#963358",
+"#3a3670",
+"#d6a44f"
+]
+},
+"02-23": {
+"titre": "Servir le peuple",
+"annee": 2022,
+"couleur": "#c91e0d",
+"palette": [
+"#c91e0d",
+"#7b0a06",
+"#1b0d0d",
+"#56261e",
+"#f7ccb1"
+]
+},
+"02-24": {
+"titre": "Slevin",
+"annee": 2006,
+"couleur": "#bc1020",
+"palette": [
+"#bc1020",
+"#2b272c",
+"#9c6456",
+"#dab6ab",
+"#661011"
+]
+},
+"02-25": {
+"titre": "Domination Nakite",
+"annee": 1998,
+"couleur": "#ed0b20",
+"palette": [
+"#ed0b20",
+"#181115",
+"#ddc4c2",
+"#412a6d",
+"#683626"
+]
+},
+"02-26": {
+"titre": "Bloodsport, tous les coups sont permis",
+"annee": 1988,
+"couleur": "#95271a",
+"palette": [
+"#090305",
+"#95271a",
+"#6e504d",
+"#ece0c8",
+"#db9e72"
+]
+},
+"02-27": {
+"titre": "Dune : Deuxième partie",
+"annee": 2024,
+"couleur": "#dc5407",
+"palette": [
+"#dc5407",
+"#a32807",
+"#6d190a",
+"#f49a1f",
+"#310d08"
+]
+},
+"02-28": {
+"titre": "Red Sparrow",
+"annee": 2018,
+"couleur": "#a90000",
+"palette": [
+"#a90000",
+"#740203",
+"#8e0101",
+"#550203",
+"#230302"
+]
+},
+"02-29": {
+"titre": "Dingo et Max 2 : Les Sportifs de l'extrême",
+"annee": 2000,
+"couleur": "#ecca6c",
+"palette": [
+"#c5cac3",
+"#7bb8de",
+"#ecca6c",
+"#b48153",
+"#525177"
+]
+},
+"03-01": {
+"titre": "Le Lorax",
+"annee": 2012,
+"couleur": "#fc830a",
+"palette": [
+"#fc830a",
+"#faf5f0",
+"#f8df5d",
+"#bc4622",
+"#f19e43"
+]
+},
+"03-02": {
+"titre": "Kung Fu Panda 4",
+"annee": 2024,
+"couleur": "#a64817",
+"palette": [
+"#e1d7c0",
+"#49483e",
+"#c1a873",
+"#a64817",
+"#cc8eac"
+]
+},
+"03-03": {
+"titre": "Novocaïne",
+"annee": 2025,
+"couleur": "#edcc2a",
+"palette": [
+"#edcc2a",
+"#343343",
+"#a77f55",
+"#d39229",
+"#9293a5"
+]
+},
+"03-04": {
+"titre": "Watchmen : Les Gardiens",
+"annee": 2009,
+"couleur": "#1989ad",
+"palette": [
+"#081111",
+"#0d445b",
+"#1989ad",
+"#488876",
+"#90934e"
+]
+},
+"03-05": {
+"titre": "Meurtre au soleil",
+"annee": 1982,
+"couleur": "#0256ad",
+"palette": [
+"#0256ad",
+"#b58430",
+"#c2b295",
+"#5f5439",
+"#3d75af"
+]
+},
+"03-06": {
+"titre": "Dragon Ball Z - Broly le super guerrier",
+"annee": 1993,
+"couleur": "#ee1e47",
+"palette": [
+"#f0ebd1",
+"#8a5730",
+"#e89b5f",
+"#5b2e5e",
+"#ee1e47"
+]
+},
+"03-07": {
+"titre": "Les Larmes du soleil",
+"annee": 2003,
+"couleur": "#f3bc52",
+"palette": [
+"#f3bc52",
+"#0d0202",
+"#ca712b",
+"#7b2d1c",
+"#fbf0cb"
+]
+},
+"03-08": {
+"titre": "Evangelion:3.0+1.01 Thrice Upon A Time",
+"annee": 2021,
+"couleur": "#0e59a5",
+"palette": [
+"#f7f7f7",
+"#0e59a5",
+"#48a2d1",
+"#bdcacf",
+"#675d62"
+]
+},
+"03-09": {
+"titre": "The Ultimate Gift",
+"annee": 2007,
+"couleur": "#b25a3d",
+"palette": [
+"#150f0d",
+"#5f5741",
+"#ebcaac",
+"#b25a3d",
+"#aaa45d"
+]
+},
+"03-10": {
+"titre": "Alerte rouge",
+"annee": 2022,
+"couleur": "#cf5834",
+"palette": [
+"#878fa2",
+"#d2b79b",
+"#351b20",
+"#cf5834",
+"#75342b"
+]
+},
+"03-11": {
+"titre": "Flamin' Hot",
+"annee": 2023,
+"couleur": "#fbaa11",
+"palette": [
+"#130a0d",
+"#da4304",
+"#fbaa11",
+"#61110c",
+"#e5d4a0"
+]
+},
+"03-12": {
+"titre": "Hunger Games",
+"annee": 2012,
+"couleur": "#c2440f",
+"palette": [
+"#150908",
+"#5e2f1e",
+"#bb9779",
+"#c2440f",
+"#f2b33b"
+]
+},
+"03-13": {
+"titre": "Mon cousin Vinny",
+"annee": 1992,
+"couleur": "#a8562f",
+"palette": [
+"#74381f",
+"#1d1715",
+"#4c2d21",
+"#a8562f",
+"#c69666"
+]
+},
+"03-14": {
+"titre": "L'Âge de glace",
+"annee": 2002,
+"couleur": "#d2a15d",
+"palette": [
+"#f9f9f7",
+"#d2a15d",
+"#68b2e0",
+"#7b502e",
+"#2e2016"
+]
+},
+"03-15": {
+"titre": "Les Croods",
+"annee": 2013,
+"couleur": "#ae653e",
+"palette": [
+"#332017",
+"#ae653e",
+"#96cde3",
+"#7b7560",
+"#a2a13c"
+]
+},
+"03-16": {
+"titre": "Ambulance",
+"annee": 2022,
+"couleur": "#e31310",
+"palette": [
+"#161415",
+"#e31310",
+"#78231d",
+"#f2eae4",
+"#99807b"
+]
+},
+"03-17": {
+"titre": "She's the Man",
+"annee": 2006,
+"couleur": "#eb5043",
+"palette": [
+"#faf8f6",
+"#e6c09b",
+"#c27a4a",
+"#371c11",
+"#eb5043"
+]
+},
+"03-18": {
+"titre": "En route !",
+"annee": 2015,
+"couleur": "#35a9f5",
+"palette": [
+"#bcddf0",
+"#35a9f5",
+"#7f5737",
+"#7aa328",
+"#8554ba"
+]
+},
+"03-19": {
+"titre": "Monstres contre Aliens",
+"annee": 2009,
+"couleur": "#198ccd",
+"palette": [
+"#5cbfe0",
+"#198ccd",
+"#2e3134",
+"#c2c0a1",
+"#a46c3b"
+]
+},
+"03-20": {
+"titre": "Sexcrimes",
+"annee": 1998,
+"couleur": "#cc9528",
+"palette": [
+"#0d0918",
+"#d4ede4",
+"#716a3d",
+"#cc9528",
+"#41363e"
+]
+},
+"03-21": {
+"titre": "The Surrogate Woman",
+"annee": 1987,
+"couleur": "#f53717",
+"palette": [
+"#f53717",
+"#f6eed9",
+"#d99056",
+"#f1de13",
+"#5a5455"
+]
+},
+"03-22": {
+"titre": "Shooter, tireur d'élite",
+"annee": 2007,
+"couleur": "#d86225",
+"palette": [
+"#160d0e",
+"#8cdbe1",
+"#d86225",
+"#75201b",
+"#667ca4"
+]
+},
+"03-23": {
+"titre": "Donjons & Dragons : l'Honneur des voleurs",
+"annee": 2023,
+"couleur": "#a75435",
+"palette": [
+"#301920",
+"#663a2f",
+"#b49e8f",
+"#657182",
+"#a75435"
+]
+},
+"03-24": {
+"titre": "Godzilla vs. Kong",
+"annee": 2021,
+"couleur": "#ca3517",
+"palette": [
+"#ca3517",
+"#241510",
+"#802516",
+"#2c634e",
+"#dc7d3d"
+]
+},
+"03-25": {
+"titre": "Pierre Lapin 2 : Panique en ville",
+"annee": 2021,
+"couleur": "#d6712d",
+"palette": [
+"#516037",
+"#569dc7",
+"#292a2f",
+"#d6712d",
+"#dddace"
+]
+},
+"03-26": {
+"titre": "Kick-Ass",
+"annee": 2010,
+"couleur": "#cd9914",
+"palette": [
+"#0d140e",
+"#074f38",
+"#81511b",
+"#cd9914",
+"#56ab8d"
+]
+},
+"03-27": {
+"titre": "The Raid 2",
+"annee": 2014,
+"couleur": "#9f3d25",
+"palette": [
+"#050a09",
+"#4d201a",
+"#9f3d25",
+"#ca8566",
+"#efd9cb"
+]
+},
+"03-28": {
+"titre": "Kaiju No. 8: Mission Recon",
+"annee": 2025,
+"couleur": "#68b9d5",
+"palette": [
+"#1f1717",
+"#872c1d",
+"#e2e4df",
+"#68b9d5",
+"#968e8c"
+]
+},
+"03-29": {
+"titre": "L'Âge de glace 2",
+"annee": 2006,
+"couleur": "#3190cf",
+"palette": [
+"#3190cf",
+"#572d21",
+"#a1d0eb",
+"#be7439",
+"#bca47e"
+]
+},
+"03-30": {
+"titre": "Les Tortues Ninja",
+"annee": 1990,
+"couleur": "#238fbe",
+"palette": [
+"#101415",
+"#1a487f",
+"#238fbe",
+"#6f705c",
+"#b9822d"
+]
+},
+"03-31": {
+"titre": "Szeleburdi vakáció",
+"annee": 1987,
+"couleur": "#c39331",
+"palette": [
+"#f8f9f7",
+"#2a251e",
+"#8d937b",
+"#8d4e28",
+"#c39331"
+]
+},
+"04-01": {
+"titre": "Hababam Sınıfı",
+"annee": 1975,
+"couleur": "#db3d2d",
+"palette": [
+"#351d1a",
+"#905944",
+"#cab19d",
+"#db3d2d",
+"#c5ae21"
+]
+},
+"04-02": {
+"titre": "Tolérance Zéro",
+"annee": 2004,
+"couleur": "#b24b2a",
+"palette": [
+"#180c10",
+"#5d2921",
+"#b24b2a",
+"#d58d36",
+"#cd956f"
+]
+},
+"04-03": {
+"titre": "L'éducatrice",
+"annee": 1996,
+"couleur": "#e4421a",
+"palette": [
+"#111013",
+"#1b548e",
+"#e4421a",
+"#6b312a",
+"#f0cbb2"
+]
+},
+"04-04": {
+"titre": "Monsieur Link",
+"annee": 2019,
+"couleur": "#0fb8e6",
+"palette": [
+"#0a4c6c",
+"#126775",
+"#0fb8e6",
+"#1edff7",
+"#95574e"
+]
+},
+"04-05": {
+"titre": "Air",
+"annee": 2023,
+"couleur": "#ed0d06",
+"palette": [
+"#190908",
+"#b2281d",
+"#ed0d06",
+"#5c1e17",
+"#bd9986"
+]
+},
+"04-06": {
+"titre": "Planète terreur",
+"annee": 2007,
+"couleur": "#a81c26",
+"palette": [
+"#a81c26",
+"#141212",
+"#672a20",
+"#a06d59",
+"#d7b19a"
+]
+},
+"04-07": {
+"titre": "Drop Game",
+"annee": 2025,
+"couleur": "#f20c05",
+"palette": [
+"#f20c05",
+"#2d0710",
+"#1c40d4",
+"#6a080c",
+"#28216b"
+]
+},
+"04-08": {
+"titre": "Soul Surfer",
+"annee": 2011,
+"couleur": "#306baa",
+"palette": [
+"#6ba7d3",
+"#306baa",
+"#a67768",
+"#d2d5e1",
+"#3f352d"
+]
+},
+"04-09": {
+"titre": "Sete Anos em Maio",
+"annee": 2019,
+"couleur": "#6d0a0a",
+"palette": [
+"#6d0a0a",
+"#5b1011",
+"#110909",
+"#370c0e",
+"#d7cbcb"
+]
+},
+"04-10": {
+"titre": "Douze hommes en colère",
+"annee": 1957,
+"couleur": "#e7ad31",
+"palette": [
+"#a32520",
+"#e7ad31",
+"#b75f22",
+"#f7f1ec",
+"#592b1c"
+]
+},
+"04-11": {
+"titre": "Dragonkeeper",
+"annee": 2024,
+"couleur": "#b73923",
+"palette": [
+"#3a2836",
+"#cc8e8a",
+"#fae8bf",
+"#65221f",
+"#b73923"
+]
+},
+"04-12": {
+"titre": "Mortal Kombat Legends: Scorpion's Revenge",
+"annee": 2020,
+"couleur": "#c23d24",
+"palette": [
+"#c23d24",
+"#22140e",
+"#6a331d",
+"#d3732e",
+"#ebbd26"
+]
+},
+"04-13": {
+"titre": "American Psycho",
+"annee": 2000,
+"couleur": "#b91e22",
+"palette": [
+"#f4f8fc",
+"#b91e22",
+"#6f201d",
+"#a0b1c5",
+"#1d181d"
+]
+},
+"04-14": {
+"titre": "VIRGO",
+"annee": 2021,
+"couleur": "#f4db25",
+"palette": [
+"#94fcda",
+"#5f3445",
+"#817078",
+"#86afa1",
+"#f4db25"
+]
+},
+"04-15": {
+"titre": "Adam's Apples",
+"annee": 2005,
+"couleur": "#ebc20d",
+"palette": [
+"#f5f6f7",
+"#98804e",
+"#b9b2a4",
+"#4a3b1c",
+"#ebc20d"
+]
+},
+"04-16": {
+"titre": "Kill Bill : Volume 2",
+"annee": 2004,
+"couleur": "#e50702",
+"palette": [
+"#e50702",
+"#100f0e",
+"#af5327",
+"#f0d70f",
+"#caa57d"
+]
+},
+"04-17": {
+"titre": "Citizen Kane",
+"annee": 1941,
+"couleur": "#d4a44f",
+"palette": [
+"#f1e7d2",
+"#110f0a",
+"#d4a44f",
+"#845725",
+"#4a634c"
+]
+},
+"04-18": {
+"titre": "Le Ministère de la Sale Guerre",
+"annee": 2024,
+"couleur": "#db4010",
+"palette": [
+"#35120b",
+"#7c3a1a",
+"#db4010",
+"#e29531",
+"#f7d43c"
+]
+},
+"04-19": {
+"titre": "The Lucky One",
+"annee": 2012,
+"couleur": "#976757",
+"palette": [
+"#976757",
+"#53332d",
+"#160c11",
+"#dbb48a",
+"#f2f0e8"
+]
+},
+"04-20": {
+"titre": "U-571",
+"annee": 2000,
+"couleur": "#bd1605",
+"palette": [
+"#0c0303",
+"#7e0404",
+"#bd1605",
+"#450506",
+"#f19842"
+]
+},
+"04-21": {
+"titre": "Simetierre",
+"annee": 1989,
+"couleur": "#cd5a0d",
+"palette": [
+"#070404",
+"#cd5a0d",
+"#d6a53d",
+"#87744f",
+"#6f2c1b"
+]
+},
+"04-22": {
+"titre": "Les Mitchell contre les machines",
+"annee": 2021,
+"couleur": "#d9863f",
+"palette": [
+"#9ed9eb",
+"#e3dec9",
+"#925f47",
+"#d9863f",
+"#403435"
+]
+},
+"04-23": {
+"titre": "Loin de la foule déchaînée",
+"annee": 2015,
+"couleur": "#bb7848",
+"palette": [
+"#2a1827",
+"#723e30",
+"#bb7848",
+"#fcf4d9",
+"#dcb680"
+]
+},
+"04-24": {
+"titre": "The Fall Guy",
+"annee": 2024,
+"couleur": "#ec9333",
+"palette": [
+"#76b6e1",
+"#4b4248",
+"#c4c5c7",
+"#a17563",
+"#ec9333"
+]
+},
+"04-25": {
+"titre": "Avengers : Infinity War",
+"annee": 2018,
+"couleur": "#cd5c3f",
+"palette": [
+"#100712",
+"#3c2b50",
+"#7c343c",
+"#cd5c3f",
+"#cd9e84"
+]
+},
+"04-26": {
+"titre": "Friday",
+"annee": 1995,
+"couleur": "#fc910c",
+"palette": [
+"#181518",
+"#f8253c",
+"#7a564b",
+"#fc910c",
+"#cdbdb6"
+]
+},
+"04-27": {
+"titre": "Turtles All the Way Down",
+"annee": 2024,
+"couleur": "#f19a28",
+"palette": [
+"#f19a28",
+"#c7a37e",
+"#efbc54",
+"#9d4d42",
+"#31231d"
+]
+},
+"04-28": {
+"titre": "AMEX Unstaged Presents: Vampire Weekend",
+"annee": 2013,
+"couleur": "#1455e6",
+"palette": [
+"#1455e6",
+"#181928",
+"#4a5366",
+"#a3b1bd",
+"#3658ab"
+]
+},
+"04-29": {
+"titre": "Les Prédateurs",
+"annee": 1983,
+"couleur": "#072bc6",
+"palette": [
+"#09070a",
+"#072bc6",
+"#13267e",
+"#c0744e",
+"#e5d4c2"
+]
+},
+"04-30": {
+"titre": "Garfield : Héros malgré lui",
+"annee": 2024,
+"couleur": "#f17205",
+"palette": [
+"#f17205",
+"#faa307",
+"#fbca21",
+"#7c280f",
+"#e3d4c2"
+]
+},
+"05-01": {
+"titre": "Nonnas",
+"annee": 2025,
+"couleur": "#db954a",
+"palette": [
+"#594932",
+"#231a11",
+"#db954a",
+"#a24721",
+"#d6b991"
+]
+},
+"05-02": {
+"titre": "Austin Powers",
+"annee": 1997,
+"couleur": "#fa228e",
+"palette": [
+"#fa228e",
+"#1a3861",
+"#aec2d9",
+"#ed99c5",
+"#c37962"
+]
+},
+"05-03": {
+"titre": "Les Gardiens de la Galaxie : Volume 3",
+"annee": 2023,
+"couleur": "#d57160",
+"palette": [
+"#f5f1ed",
+"#382b52",
+"#8b5669",
+"#512288",
+"#d57160"
+]
+},
+"05-04": {
+"titre": "Doctor Strange in the Multiverse of Madness",
+"annee": 2022,
+"couleur": "#ce3e18",
+"palette": [
+"#20120f",
+"#90210e",
+"#5c1c13",
+"#ce3e18",
+"#de8c53"
+]
+},
+"05-05": {
+"titre": "Enter the Void",
+"annee": 2010,
+"couleur": "#de4127",
+"palette": [
+"#060102",
+"#de4127",
+"#500d17",
+"#d0a730",
+"#a22227"
+]
+},
+"05-06": {
+"titre": "Spy",
+"annee": 2015,
+"couleur": "#c32734",
+"palette": [
+"#1d1c21",
+"#fcfcfb",
+"#c7a396",
+"#c32734",
+"#65504e"
+]
+},
+"05-07": {
+"titre": "Dragon, l'histoire de Bruce Lee",
+"annee": 1993,
+"couleur": "#ec6a0f",
+"palette": [
+"#af1308",
+"#ec6a0f",
+"#edeae4",
+"#ecb33d",
+"#2b1a15"
+]
+},
+"05-08": {
+"titre": "Karate Kid: Legends",
+"annee": 2025,
+"couleur": "#c9572c",
+"palette": [
+"#120b0e",
+"#7c482a",
+"#d09b4e",
+"#45271d",
+"#c9572c"
+]
+},
+"05-09": {
+"titre": "Sueurs froides",
+"annee": 1958,
+"couleur": "#dc2829",
+"palette": [
+"#dc2829",
+"#e16e66",
+"#f5eeee",
+"#e1a8a1",
+"#171216"
+]
+},
+"05-10": {
+"titre": "Le Grand Bleu",
+"annee": 1988,
+"couleur": "#2894d0",
+"palette": [
+"#324193",
+"#2269b1",
+"#2894d0",
+"#87cae8",
+"#102a43"
+]
+},
+"05-11": {
+"titre": "The Kissing Booth",
+"annee": 2018,
+"couleur": "#41a5d6",
+"palette": [
+"#41a5d6",
+"#d8d6c1",
+"#68d2e5",
+"#352b49",
+"#a77a68"
+]
+},
+"05-12": {
+"titre": "USS Alabama",
+"annee": 1995,
+"couleur": "#d52117",
+"palette": [
+"#a8362c",
+"#4a0b0d",
+"#170808",
+"#d9b6ae",
+"#d52117"
+]
+},
+"05-13": {
+"titre": "Mes meilleures amies",
+"annee": 2011,
+"couleur": "#cf427b",
+"palette": [
+"#663c29",
+"#1a0e09",
+"#926b56",
+"#cf427b",
+"#cabcba"
+]
+},
+"05-14": {
+"titre": "Destination Finale : Bloodlines",
+"annee": 2025,
+"couleur": "#db2d75",
+"palette": [
+"#180304",
+"#db2d75",
+"#c5382e",
+"#560e17",
+"#f6b7a2"
+]
+},
+"05-15": {
+"titre": "John Wick : Parabellum",
+"annee": 2019,
+"couleur": "#f94d1a",
+"palette": [
+"#f94d1a",
+"#d51840",
+"#fac3cc",
+"#8f2c81",
+"#fdae33"
+]
+},
+"05-16": {
+"titre": "Hit Man",
+"annee": 2024,
+"couleur": "#f5b714",
+"palette": [
+"#17120e",
+"#482c15",
+"#f5b714",
+"#b47645",
+"#c32f0d"
+]
+},
+"05-17": {
+"titre": "Nos voisins, les hommes",
+"annee": 2006,
+"couleur": "#1c9adc",
+"palette": [
+"#1c9adc",
+"#d4ceb5",
+"#322b2c",
+"#877a59",
+"#b76033"
+]
+},
+"05-18": {
+"titre": "Shrek",
+"annee": 2001,
+"couleur": "#efc341",
+"palette": [
+"#4d92cb",
+"#efc341",
+"#ecd490",
+"#946f4e",
+"#3a281d"
+]
+},
+"05-19": {
+"titre": "Apocalypse Now",
+"annee": 1979,
+"couleur": "#bc1d21",
+"palette": [
+"#8b1d21",
+"#bc1d21",
+"#181110",
+"#4d201d",
+"#f8b55f"
+]
+},
+"05-20": {
+"titre": "Willow",
+"annee": 1988,
+"couleur": "#cf5838",
+"palette": [
+"#cf5838",
+"#fcfaf7",
+"#7a3e35",
+"#ecb77c",
+"#3b1621"
+]
+},
+"05-21": {
+"titre": "Rambo II : La Mission",
+"annee": 1985,
+"couleur": "#ec8228",
+"palette": [
+"#0c0a08",
+"#7a6b52",
+"#e0eccd",
+"#3c342a",
+"#ec8228"
+]
+},
+"05-22": {
+"titre": "Boulevard de la mort",
+"annee": 2007,
+"couleur": "#ad151c",
+"palette": [
+"#0a0808",
+"#d6bf9c",
+"#ad151c",
+"#a49179",
+"#61574c"
+]
+},
+"05-23": {
+"titre": "Indiana Jones et le Temple maudit",
+"annee": 1984,
+"couleur": "#ca4811",
+"palette": [
+"#180001",
+"#420b07",
+"#8f3d1b",
+"#ca4811",
+"#ddab7d"
+]
+},
+"05-24": {
+"titre": "Spirit, l'étalon des plaines",
+"annee": 2002,
+"couleur": "#0bb6b7",
+"palette": [
+"#0e869b",
+"#0bb6b7",
+"#b97a35",
+"#1f1717",
+"#543c30"
+]
+},
+"05-25": {
+"titre": "Kung Fu Panda 2",
+"annee": 2011,
+"couleur": "#f7c310",
+"palette": [
+"#f7c310",
+"#e0981b",
+"#fce514",
+"#241309",
+"#af9061"
+]
+},
+"05-26": {
+"titre": "Bob's Burgers : Le Film",
+"annee": 2022,
+"couleur": "#e4d738",
+"palette": [
+"#e29f53",
+"#e4d738",
+"#d6cbbd",
+"#534743",
+"#ce4542"
+]
+},
+"05-27": {
+"titre": "Mi-temps au mitard",
+"annee": 2005,
+"couleur": "#fbd539",
+"palette": [
+"#3c5f97",
+"#201922",
+"#c7b9b4",
+"#d46035",
+"#fbd539"
+]
+},
+"05-28": {
+"titre": "La Dernière Tentation du Christ",
+"annee": 1988,
+"couleur": "#f70101",
+"palette": [
+"#f70101",
+"#251f20",
+"#3e1414",
+"#630a0a",
+"#a30607"
+]
+},
+"05-29": {
+"titre": "Le crime était presque parfait",
+"annee": 1954,
+"couleur": "#ed3e31",
+"palette": [
+"#ed3e31",
+"#0f0805",
+"#4c1d18",
+"#943b2c",
+"#e9c38e"
+]
+},
+"05-30": {
+"titre": "Wonder Woman",
+"annee": 2017,
+"couleur": "#f9a631",
+"palette": [
+"#2d130b",
+"#f9a631",
+"#d1b59f",
+"#d25f16",
+"#733214"
+]
+},
+"05-31": {
+"titre": "La Somme de toutes les peurs",
+"annee": 2002,
+"couleur": "#a70904",
+"palette": [
+"#a70904",
+"#1e0912",
+"#6a1e1b",
+"#cb9c85",
+"#dc720e"
+]
+},
+"06-01": {
+"titre": "Jurassic World : Le Monde d’après",
+"annee": 2022,
+"couleur": "#d98e1e",
+"palette": [
+"#150902",
+"#9e5e19",
+"#532b0c",
+"#d98e1e",
+"#f4cc39"
+]
+},
+"06-02": {
+"titre": "Le Cercle des poètes disparus",
+"annee": 1989,
+"couleur": "#f9c643",
+"palette": [
+"#080502",
+"#f9c643",
+"#a42108",
+"#ba7840",
+"#dbcac1"
+]
+},
+"06-03": {
+"titre": "Big",
+"annee": 1988,
+"couleur": "#c11619",
+"palette": [
+"#c11619",
+"#e35558",
+"#e8ebea",
+"#1e1f23",
+"#727c8d"
+]
+},
+"06-04": {
+"titre": "Kung Fu Panda",
+"annee": 2008,
+"couleur": "#d28227",
+"palette": [
+"#1c1516",
+"#5c2313",
+"#d28227",
+"#d43625",
+"#dacaaa"
+]
+},
+"06-05": {
+"titre": "Les Ailes de l'enfer",
+"annee": 1997,
+"couleur": "#f68a07",
+"palette": [
+"#1e130a",
+"#6b3a14",
+"#ce5807",
+"#f68a07",
+"#fdc532"
+]
+},
+"06-06": {
+"titre": "Madagascar 3 : Bons baisers d'Europe",
+"annee": 2012,
+"couleur": "#057ebf",
+"palette": [
+"#057ebf",
+"#2dafd6",
+"#a5d8e2",
+"#264357",
+"#a9744c"
+]
+},
+"06-07": {
+"titre": "Ocean's 8",
+"annee": 2018,
+"couleur": "#f80009",
+"palette": [
+"#f80009",
+"#b80c17",
+"#191314",
+"#572f2b",
+"#b19187"
+]
+},
+"06-08": {
+"titre": "S.O.S. Fantômes",
+"annee": 1984,
+"couleur": "#fb0202",
+"palette": [
+"#010101",
+"#fb0202",
+"#f9f9f9",
+"#837b7b",
+"#93201d"
+]
+},
+"06-09": {
+"titre": "60 secondes chrono",
+"annee": 2000,
+"couleur": "#da5f27",
+"palette": [
+"#0e0402",
+"#da5f27",
+"#742115",
+"#f3c443",
+"#fbf8e4"
+]
+},
+"06-10": {
+"titre": "The Karate Kid",
+"annee": 2010,
+"couleur": "#cc2614",
+"palette": [
+"#cc2614",
+"#12090a",
+"#ea5d1b",
+"#8e1e10",
+"#f09322"
+]
+},
+"06-11": {
+"titre": "Dragon Ball Super : Super Hero",
+"annee": 2022,
+"couleur": "#dca517",
+"palette": [
+"#353059",
+"#7c648c",
+"#eae9ee",
+"#965946",
+"#dca517"
+]
+},
+"06-12": {
+"titre": "Le Choc des Titans",
+"annee": 1981,
+"couleur": "#d24312",
+"palette": [
+"#080303",
+"#d24312",
+"#190958",
+"#f5c278",
+"#7f2223"
+]
+},
+"06-13": {
+"titre": "On ne vit que deux fois",
+"annee": 1967,
+"couleur": "#a61903",
+"palette": [
+"#060000",
+"#a61903",
+"#c27d57",
+"#d7b99e",
+"#571c18"
+]
+},
+"06-14": {
+"titre": "Hitman & Bodyguard 2",
+"annee": 2021,
+"couleur": "#f2a131",
+"palette": [
+"#f2a131",
+"#f9c944",
+"#a74b24",
+"#5c2619",
+"#25110c"
+]
+},
+"06-15": {
+"titre": "Le Roi lion",
+"annee": 1994,
+"couleur": "#f39e35",
+"palette": [
+"#f9f4d8",
+"#d04e23",
+"#401b35",
+"#943136",
+"#f39e35"
+]
+},
+"06-16": {
+"titre": "Le Monde de Dory",
+"annee": 2016,
+"couleur": "#31b6de",
+"palette": [
+"#31b6de",
+"#0e73b4",
+"#0a2858",
+"#853e3e",
+"#d7d745"
+]
+},
+"06-17": {
+"titre": "Luca",
+"annee": 2021,
+"couleur": "#3086c6",
+"palette": [
+"#3086c6",
+"#7dcbe3",
+"#1e4357",
+"#d29460",
+"#81735a"
+]
+},
+"06-18": {
+"titre": "Dodgeball : Même pas mal !",
+"annee": 2004,
+"couleur": "#c93639",
+"palette": [
+"#c93639",
+"#fdfbfa",
+"#c58969",
+"#322725",
+"#efbf26"
+]
+},
+"06-19": {
+"titre": "Wanted : Choisis ton destin",
+"annee": 2008,
+"couleur": "#c88031",
+"palette": [
+"#150504",
+"#975229",
+"#5f2819",
+"#c88031",
+"#e6bb62"
+]
+},
+"06-20": {
+"titre": "Moi, moche et méchant 4",
+"annee": 2024,
+"couleur": "#2c10b3",
+"palette": [
+"#2c10b3",
+"#14132d",
+"#ee7936",
+"#7c6bb2",
+"#dd4b66"
+]
+},
+"06-21": {
+"titre": "La Garçonnière",
+"annee": 1960,
+"couleur": "#e90102",
+"palette": [
+"#e90102",
+"#fcfcfc",
+"#0f0a0a",
+"#9b302c",
+"#cdb1b0"
+]
+},
+"06-22": {
+"titre": "Karate Kid",
+"annee": 1984,
+"couleur": "#bd5f38",
+"palette": [
+"#8f674b",
+"#a9c3d3",
+"#bd5f38",
+"#c49871",
+"#170c0d"
+]
+},
+"06-23": {
+"titre": "Chicken Run",
+"annee": 2000,
+"couleur": "#da5e29",
+"palette": [
+"#10872b",
+"#124217",
+"#da5e29",
+"#f9ca3f",
+"#dbcbbe"
+]
+},
+"06-24": {
+"titre": "Copains pour toujours",
+"annee": 2010,
+"couleur": "#39a6da",
+"palette": [
+"#f5f3ef",
+"#363646",
+"#d2a68a",
+"#39a6da",
+"#abc2d4"
+]
+},
+"06-25": {
+"titre": "The Thing",
+"annee": 1982,
+"couleur": "#246bb4",
+"palette": [
+"#246bb4",
+"#6aa0d5",
+"#d9e2e9",
+"#96582b",
+"#3f484d"
+]
+},
+"06-26": {
+"titre": "WALL·E",
+"annee": 2008,
+"couleur": "#1c7fc3",
+"palette": [
+"#0b4380",
+"#8bd0f1",
+"#1c7fc3",
+"#0c1431",
+"#99552c"
+]
+},
+"06-27": {
+"titre": "Y a-t-il un pilote dans l'avion ?",
+"annee": 1980,
+"couleur": "#5aa8df",
+"palette": [
+"#5aa8df",
+"#a2bfd5",
+"#e1e6e9",
+"#4d5e6d",
+"#a8554f"
+]
+},
+"06-28": {
+"titre": "Spider-Man : Far From Home",
+"annee": 2019,
+"couleur": "#b71822",
+"palette": [
+"#b71822",
+"#761518",
+"#c3b9b8",
+"#1f1818",
+"#5e5d69"
+]
+},
+"06-29": {
+"titre": "Les Minions 2 : Il était une fois Gru",
+"annee": 2022,
+"couleur": "#f6a81c",
+"palette": [
+"#f6a81c",
+"#ec5c21",
+"#bda18e",
+"#353440",
+"#aa24bb"
+]
+},
+"06-30": {
+"titre": "American Nightmare 5 : Sans limites",
+"annee": 2021,
+"couleur": "#e17523",
+"palette": [
+"#1b1417",
+"#7f230e",
+"#f2cb7a",
+"#e17523",
+"#5c5844"
+]
+},
+"07-01": {
+"titre": "Armageddon",
+"annee": 1998,
+"couleur": "#edad2d",
+"palette": [
+"#0a0606",
+"#edad2d",
+"#d14e2d",
+"#7c3326",
+"#e1d0bd"
+]
+},
+"07-02": {
+"titre": "Harold et Kumar chassent le burger",
+"annee": 2004,
+"couleur": "#0351a3",
+"palette": [
+"#181717",
+"#e1c2b1",
+"#74635b",
+"#0351a3",
+"#4886c2"
+]
+},
+"07-03": {
+"titre": "Midsommar",
+"annee": 2019,
+"couleur": "#d58758",
+"palette": [
+"#d58758",
+"#7c5930",
+"#353318",
+"#ebbf84",
+"#4b9b9c"
+]
+},
+"07-04": {
+"titre": "Police Story 3 : Supercop",
+"annee": 1992,
+"couleur": "#a34526",
+"palette": [
+"#383f47",
+"#abaeab",
+"#dcc08d",
+"#b87a4c",
+"#a34526"
+]
+},
+"07-05": {
+"titre": "Shaolin Soccer",
+"annee": 2001,
+"couleur": "#f5d828",
+"palette": [
+"#f5d828",
+"#de9318",
+"#bb4c19",
+"#523230",
+"#ba9c69"
+]
+},
+"07-06": {
+"titre": "Tigre & Dragon",
+"annee": 2000,
+"couleur": "#efdb41",
+"palette": [
+"#efdb41",
+"#b57528",
+"#d9aa20",
+"#412338",
+"#804936"
+]
+},
+"07-07": {
+"titre": "Black Widow",
+"annee": 2021,
+"couleur": "#f7150c",
+"palette": [
+"#e5e5e5",
+"#aea3a2",
+"#252123",
+"#f7150c",
+"#774432"
+]
+},
+"07-08": {
+"titre": "Space Jam : Nouvelle Ère",
+"annee": 2021,
+"couleur": "#ea4526",
+"palette": [
+"#ea4526",
+"#a74959",
+"#5f478c",
+"#c3abbe",
+"#231223"
+]
+},
+"07-09": {
+"titre": "Superman",
+"annee": 2025,
+"couleur": "#87120c",
+"palette": [
+"#350d11",
+"#ecebe7",
+"#87120c",
+"#353471",
+"#da865c"
+]
+},
+"07-10": {
+"titre": "L'Arme fatale 4",
+"annee": 1998,
+"couleur": "#d23b2d",
+"palette": [
+"#0f0a09",
+"#d23b2d",
+"#5b261c",
+"#e4ba95",
+"#ac6c50"
+]
+},
+"07-11": {
+"titre": "Descendants : L’Ascension de Red",
+"annee": 2024,
+"couleur": "#bb4e43",
+"palette": [
+"#e6bd8c",
+"#1e130d",
+"#a0725a",
+"#70312d",
+"#bb4e43"
+]
+},
+"07-12": {
+"titre": "Le Roi Lion",
+"annee": 2019,
+"couleur": "#dd5511",
+"palette": [
+"#dd5511",
+"#1e0704",
+"#942d0a",
+"#f69c08",
+"#fcd80a"
+]
+},
+"07-13": {
+"titre": "Liliane",
+"annee": 1933,
+"couleur": "#cd953a",
+"palette": [
+"#17150f",
+"#cd953a",
+"#a24a16",
+"#0a2c67",
+"#ded4c2"
+]
+},
+"07-14": {
+"titre": "Together",
+"annee": 2025,
+"couleur": "#ee9f62",
+"palette": [
+"#100502",
+"#7b3927",
+"#4a1e13",
+"#a9583c",
+"#ee9f62"
+]
+},
+"07-15": {
+"titre": "True lies : Le caméléon",
+"annee": 1994,
+"couleur": "#ba7c3f",
+"palette": [
+"#637175",
+"#1e1a1b",
+"#5d4730",
+"#ba7c3f",
+"#d7cc99"
+]
+},
+"07-16": {
+"titre": "The Dark Knight : Le Chevalier noir",
+"annee": 2008,
+"couleur": "#b54029",
+"palette": [
+"#0f1928",
+"#1f4959",
+"#62919c",
+"#b54029",
+"#f1b054"
+]
+},
+"07-17": {
+"titre": "American Nightmare 2 : Anarchy",
+"annee": 2014,
+"couleur": "#b0191a",
+"palette": [
+"#d8d4c9",
+"#b0191a",
+"#163565",
+"#c6aba2",
+"#c26a67"
+]
+},
+"07-18": {
+"titre": "Red 2",
+"annee": 2013,
+"couleur": "#cd1909",
+"palette": [
+"#811914",
+"#cd1909",
+"#460f10",
+"#180505",
+"#ee8233"
+]
+},
+"07-19": {
+"titre": "Barbie",
+"annee": 2023,
+"couleur": "#ed24a6",
+"palette": [
+"#f2dfe0",
+"#ed24a6",
+"#dc9370",
+"#64c7fc",
+"#d67dae"
+]
+},
+"07-20": {
+"titre": "Le Vent se lève",
+"annee": 2013,
+"couleur": "#068bbb",
+"palette": [
+"#2aa343",
+"#068bbb",
+"#bcd2d4",
+"#65abba",
+"#9e8663"
+]
+},
+"07-21": {
+"titre": "Clerks II",
+"annee": 2006,
+"couleur": "#d94724",
+"palette": [
+"#161415",
+"#d94724",
+"#d6c1b8",
+"#434567",
+"#724538"
+]
+},
+"07-22": {
+"titre": "Snake Eyes",
+"annee": 2021,
+"couleur": "#bb1913",
+"palette": [
+"#100605",
+"#3b1111",
+"#6d1613",
+"#bb1913",
+"#df7c70"
+]
+},
+"07-23": {
+"titre": "Les 4 Fantastiques : Premiers Pas",
+"annee": 2025,
+"couleur": "#3a83b4",
+"palette": [
+"#284e6c",
+"#3a83b4",
+"#88959d",
+"#d8d5c5",
+"#7f4d19"
+]
+},
+"07-24": {
+"titre": "L'Abominable Vérité",
+"annee": 2009,
+"couleur": "#e33235",
+"palette": [
+"#080708",
+"#f2f2f3",
+"#e33235",
+"#3e3939",
+"#db9b7f"
+]
+},
+"07-25": {
+"titre": "Justice League: Warworld",
+"annee": 2023,
+"couleur": "#e19634",
+"palette": [
+"#977a5b",
+"#7e4022",
+"#431f13",
+"#e19634",
+"#312b2c"
+]
+},
+"07-26": {
+"titre": "Little Miss Sunshine",
+"annee": 2006,
+"couleur": "#fedd10",
+"palette": [
+"#fedd10",
+"#110f0a",
+"#ece2cc",
+"#d3882d",
+"#785e30"
+]
+},
+"07-27": {
+"titre": "Colombiana",
+"annee": 2011,
+"couleur": "#c08028",
+"palette": [
+"#141313",
+"#3c2c21",
+"#c08028",
+"#7a4e22",
+"#e0b874"
+]
+},
+"07-28": {
+"titre": "Mission : Impossible - Rogue Nation",
+"annee": 2015,
+"couleur": "#d49641",
+"palette": [
+"#fcfbf7",
+"#dac9a1",
+"#23120b",
+"#d49641",
+"#7e4b24"
+]
+},
+"07-29": {
+"titre": "The Mask",
+"annee": 1994,
+"couleur": "#ef9407",
+"palette": [
+"#190b0d",
+"#913d0f",
+"#ef9407",
+"#eab892",
+"#aca639"
+]
+},
+"07-30": {
+"titre": "Batman : Le film",
+"annee": 1966,
+"couleur": "#e2a856",
+"palette": [
+"#1f232a",
+"#e2a856",
+"#868a98",
+"#eee5d2",
+"#c9583a"
+]
+},
+"07-31": {
+"titre": "Hot Shots !",
+"annee": 1991,
+"couleur": "#1b7fc0",
+"palette": [
+"#333633",
+"#1b7fc0",
+"#6cb5d5",
+"#d1e5e5",
+"#bc896d"
+]
+},
+"08-01": {
+"titre": "Fenêtre sur cour",
+"annee": 1954,
+"couleur": "#eb050a",
+"palette": [
+"#070102",
+"#2f1212",
+"#613923",
+"#6e100e",
+"#eb050a"
+]
+},
+"08-02": {
+"titre": "Angry Birds : Copains comme cochons",
+"annee": 2019,
+"couleur": "#1988dd",
+"palette": [
+"#ded2b6",
+"#51753d",
+"#1988dd",
+"#6cbce4",
+"#9e401d"
+]
+},
+"08-03": {
+"titre": "Princesse malgré elle",
+"annee": 2001,
+"couleur": "#c57b56",
+"palette": [
+"#edb999",
+"#e1e3e9",
+"#c57b56",
+"#46221a",
+"#a8b4c9"
+]
+},
+"08-04": {
+"titre": "Ricky Bobby : roi du circuit",
+"annee": 2006,
+"couleur": "#b4302c",
+"palette": [
+"#f1eeed",
+"#c28d73",
+"#b4302c",
+"#8391ab",
+"#3d303c"
+]
+},
+"08-05": {
+"titre": "Luck",
+"annee": 2022,
+"couleur": "#9bdc4a",
+"palette": [
+"#9bdc4a",
+"#78b937",
+"#2b3322",
+"#5c7a35",
+"#e0bd97"
+]
+},
+"08-06": {
+"titre": "Un mariage de princesse",
+"annee": 2004,
+"couleur": "#be2c25",
+"palette": [
+"#be2c25",
+"#ddad97",
+"#561212",
+"#e7d5cf",
+"#c88355"
+]
+},
+"08-07": {
+"titre": "Les Miller, une famille en herbe",
+"annee": 2013,
+"couleur": "#e29076",
+"palette": [
+"#a5cac5",
+"#5798aa",
+"#895f49",
+"#e29076",
+"#2a1b18"
+]
+},
+"08-08": {
+"titre": "Rush Hour 3",
+"annee": 2007,
+"couleur": "#de7924",
+"palette": [
+"#160a06",
+"#622a14",
+"#bf3c1d",
+"#de7924",
+"#e4ad6e"
+]
+},
+"08-09": {
+"titre": "La Couleur des sentiments",
+"annee": 2011,
+"couleur": "#fbd621",
+"palette": [
+"#fbd621",
+"#d5c6c1",
+"#7c6461",
+"#e3b92d",
+"#af8f4c"
+]
+},
+"08-10": {
+"titre": "L'Expérience interdite",
+"annee": 1990,
+"couleur": "#4181b9",
+"palette": [
+"#000002",
+"#4181b9",
+"#16456c",
+"#081930",
+"#84bbe3"
+]
+},
+"08-11": {
+"titre": "40 ans, toujours puceau",
+"annee": 2005,
+"couleur": "#e15d0b",
+"palette": [
+"#362d2a",
+"#e15d0b",
+"#fbcd42",
+"#e4d7ba",
+"#518e96"
+]
+},
+"08-12": {
+"titre": "Scott Pilgrim",
+"annee": 2010,
+"couleur": "#e70725",
+"palette": [
+"#e70725",
+"#ae0a1b",
+"#771213",
+"#2a252a",
+"#c6b69b"
+]
+},
+"08-13": {
+"titre": "Alien : Romulus",
+"annee": 2024,
+"couleur": "#e81c13",
+"palette": [
+"#e81c13",
+"#28100d",
+"#4e0f0d",
+"#b2110f",
+"#7c0f0e"
+]
+},
+"08-14": {
+"titre": "Catacombes",
+"annee": 2014,
+"couleur": "#fc0d01",
+"palette": [
+"#fc0d01",
+"#0d0202",
+"#2c0505",
+"#4f0507",
+"#910607"
+]
+},
+"08-15": {
+"titre": "Expendables 2 : Unité spéciale",
+"annee": 2012,
+"couleur": "#e58a1f",
+"palette": [
+"#140604",
+"#602311",
+"#c9330e",
+"#e58a1f",
+"#f1d07d"
+]
+},
+"08-16": {
+"titre": "Hitman & Bodyguard",
+"annee": 2017,
+"couleur": "#f54516",
+"palette": [
+"#f54516",
+"#0e0302",
+"#992b11",
+"#4d150c",
+"#eb8c24"
+]
+},
+"08-17": {
+"titre": "Opération Dragon",
+"annee": 1973,
+"couleur": "#c74e25",
+"palette": [
+"#fbfaf9",
+"#f2d260",
+"#d89a4a",
+"#c74e25",
+"#4e3127"
+]
+},
+"08-18": {
+"titre": "Barry Seal - American Traffic",
+"annee": 2017,
+"couleur": "#ae3114",
+"palette": [
+"#faf6e9",
+"#ae3114",
+"#593827",
+"#c3906f",
+"#241912"
+]
+},
+"08-19": {
+"titre": "La guerre des dieux",
+"annee": 2022,
+"couleur": "#ddb568",
+"palette": [
+"#ddb568",
+"#4e5b73",
+"#292d3a",
+"#866c52",
+"#a0a7ae"
+]
+},
+"08-20": {
+"titre": "Lola, une femme allemande",
+"annee": 1981,
+"couleur": "#bd1d5b",
+"palette": [
+"#bec4cc",
+"#913e81",
+"#57505b",
+"#daca62",
+"#bd1d5b"
+]
+},
+"08-21": {
+"titre": "Le Loup-Garou de Londres",
+"annee": 1981,
+"couleur": "#f60202",
+"palette": [
+"#010000",
+"#fdfdfd",
+"#f60202",
+"#410607",
+"#9d0d0c"
+]
+},
+"08-22": {
+"titre": "Course à la mort",
+"annee": 2008,
+"couleur": "#a35a1c",
+"palette": [
+"#1d110c",
+"#572a13",
+"#a35a1c",
+"#e2a95b",
+"#5f4e41"
+]
+},
+"08-23": {
+"titre": "Díszmagyar",
+"annee": 1949,
+"couleur": "#0c35a4",
+"palette": [
+"#a6cddc",
+"#0c35a4",
+"#506cb5",
+"#392f28",
+"#daad25"
+]
+},
+"08-24": {
+"titre": "Searching : Portée disparue",
+"annee": 2018,
+"couleur": "#4799ce",
+"palette": [
+"#06121c",
+"#4799ce",
+"#091f34",
+"#82bfd4",
+"#1f4666"
+]
+},
+"08-25": {
+"titre": "L'Homme sans visage",
+"annee": 1993,
+"couleur": "#1499d5",
+"palette": [
+"#141213",
+"#0564a8",
+"#1499d5",
+"#8a6748",
+"#e4d6be"
+]
+},
+"08-26": {
+"titre": "Le Dernier des Mohicans",
+"annee": 1992,
+"couleur": "#b23e14",
+"palette": [
+"#280e0d",
+"#741012",
+"#b23e14",
+"#ebd677",
+"#d79439"
+]
+},
+"08-27": {
+"titre": "The Legend of Hei",
+"annee": 2019,
+"couleur": "#62a3c1",
+"palette": [
+"#62a3c1",
+"#f4f5f3",
+"#ad9b84",
+"#b1b963",
+"#68584c"
+]
+},
+"08-28": {
+"titre": "Arnaques, crimes et botanique",
+"annee": 1998,
+"couleur": "#e6b767",
+"palette": [
+"#22191b",
+"#602727",
+"#e6b767",
+"#f0dba5",
+"#ad5533"
+]
+},
+"08-29": {
+"titre": "Exit 8",
+"annee": 2025,
+"couleur": "#fce005",
+"palette": [
+"#fce005",
+"#6a5654",
+"#1c1617",
+"#e0dfdd",
+"#af9e3f"
+]
+},
+"08-30": {
+"titre": "La Chair et le Sang",
+"annee": 1985,
+"couleur": "#ba5118",
+"palette": [
+"#140807",
+"#dead65",
+"#ba5118",
+"#642717",
+"#a77983"
+]
+},
+"08-31": {
+"titre": "Hyper tension",
+"annee": 2006,
+"couleur": "#f29e2c",
+"palette": [
+"#0b1423",
+"#4085a9",
+"#a9d2e9",
+"#c64526",
+"#f29e2c"
+]
+},
+"09-01": {
+"titre": "After - Chapitre 3",
+"annee": 2021,
+"couleur": "#b46831",
+"palette": [
+"#b46831",
+"#83471d",
+"#4e2511",
+"#e3b681",
+"#feeed8"
+]
+},
+"09-02": {
+"titre": "Zombie",
+"annee": 1978,
+"couleur": "#f6b014",
+"palette": [
+"#160d08",
+"#f6b014",
+"#ea7e0d",
+"#f55306",
+"#744613"
+]
+},
+"09-03": {
+"titre": "Clochette et la pierre de lune",
+"annee": 2009,
+"couleur": "#b9421d",
+"palette": [
+"#801b17",
+"#e0b075",
+"#b9421d",
+"#c2c4d0",
+"#384f58"
+]
+},
+"09-04": {
+"titre": "Ça : Chapitre 2",
+"annee": 2019,
+"couleur": "#c6130e",
+"palette": [
+"#131114",
+"#c6130e",
+"#441513",
+"#831910",
+"#8694a2"
+]
+},
+"09-05": {
+"titre": "The Guest",
+"annee": 2014,
+"couleur": "#a30b03",
+"palette": [
+"#a30b03",
+"#161414",
+"#a50a03",
+"#681411",
+"#8b7b7a"
+]
+},
+"09-06": {
+"titre": "Äkta skräck",
+"annee": 2024,
+"couleur": "#e81d0c",
+"palette": [
+"#101a1e",
+"#203a3b",
+"#45716e",
+"#e81d0c",
+"#721a14"
+]
+},
+"09-07": {
+"titre": "Love Actually",
+"annee": 2003,
+"couleur": "#b52223",
+"palette": [
+"#f7f4f1",
+"#ca9173",
+"#b52223",
+"#754e41",
+"#1e1b1e"
+]
+},
+"09-08": {
+"titre": "Barbare",
+"annee": 2022,
+"couleur": "#bb0b00",
+"palette": [
+"#bb0b00",
+"#3f080a",
+"#681d1c",
+"#aa6d6d",
+"#8b0905"
+]
+},
+"09-09": {
+"titre": "True Romance",
+"annee": 1993,
+"couleur": "#de4937",
+"palette": [
+"#eff4f8",
+"#17121a",
+"#576988",
+"#ac605c",
+"#de4937"
+]
+},
+"09-10": {
+"titre": "Les Boxtrolls",
+"annee": 2014,
+"couleur": "#ee9b30",
+"palette": [
+"#3f0704",
+"#a84b19",
+"#cca376",
+"#5e4c38",
+"#ee9b30"
+]
+},
+"09-11": {
+"titre": "Le Diable, tout le temps",
+"annee": 2020,
+"couleur": "#bd5328",
+"palette": [
+"#efede8",
+"#602714",
+"#40291e",
+"#bd5328",
+"#a38273"
+]
+},
+"09-12": {
+"titre": "Pour une poignée de dollars",
+"annee": 1964,
+"couleur": "#f0b255",
+"palette": [
+"#f5cea4",
+"#e3d6cf",
+"#5d5145",
+"#aa6933",
+"#f0b255"
+]
+},
+"09-13": {
+"titre": "Permis de Conduire",
+"annee": 2025,
+"couleur": "#c79f1a",
+"palette": [
+"#704931",
+"#261f17",
+"#e4ceb4",
+"#5c697f",
+"#c79f1a"
+]
+},
+"09-14": {
+"titre": "Millennium Actress",
+"annee": 2002,
+"couleur": "#bf5e33",
+"palette": [
+"#444241",
+"#71513e",
+"#aaa589",
+"#a27f50",
+"#bf5e33"
+]
+},
+"09-15": {
+"titre": "American Beauty",
+"annee": 1999,
+"couleur": "#cc2a2b",
+"palette": [
+"#9a1419",
+"#cc2a2b",
+"#700c0e",
+"#4c0506",
+"#d8a37b"
+]
+},
+"09-16": {
+"titre": "The Woman King",
+"annee": 2022,
+"couleur": "#e77003",
+"palette": [
+"#e77003",
+"#d54f03",
+"#a33203",
+"#ec8811",
+"#812303"
+]
+},
+"09-17": {
+"titre": "Incendies",
+"annee": 2010,
+"couleur": "#df001b",
+"palette": [
+"#df001b",
+"#120302",
+"#3e0d0c",
+"#711315",
+"#a9101c"
+]
+},
+"09-18": {
+"titre": "Lost in Translation",
+"annee": 2003,
+"couleur": "#af7832",
+"palette": [
+"#af7832",
+"#612e12",
+"#c6be73",
+"#e7e4cc",
+"#1e0b05"
+]
+},
+"09-19": {
+"titre": "Prisoner of War",
+"annee": 2025,
+"couleur": "#af753e",
+"palette": [
+"#844529",
+"#3c271b",
+"#af753e",
+"#c5a05d",
+"#d0c189"
+]
+},
+"09-20": {
+"titre": "Le Monde de Charlie",
+"annee": 2012,
+"couleur": "#add004",
+"palette": [
+"#add004",
+"#241c14",
+"#a17956",
+"#86a106",
+"#dfd0b8"
+]
+},
+"09-21": {
+"titre": "Lego Ninjago, le film",
+"annee": 2017,
+"couleur": "#d1d83b",
+"palette": [
+"#8ab130",
+"#d1d83b",
+"#4e662a",
+"#eaeba1",
+"#a68c68"
+]
+},
+"09-22": {
+"titre": "Plus fort que moi",
+"annee": 2025,
+"couleur": "#039acc",
+"palette": [
+"#039acc",
+"#0a121a",
+"#09658c",
+"#073750",
+"#c59884"
+]
+},
+"09-23": {
+"titre": "Les Évadés",
+"annee": 1994,
+"couleur": "#d59950",
+"palette": [
+"#100100",
+"#d59950",
+"#773916",
+"#3d100b",
+"#f5d9ac"
+]
+},
+"09-24": {
+"titre": "Le Nom de la rose",
+"annee": 1986,
+"couleur": "#716ab2",
+"palette": [
+"#716ab2",
+"#8f7d8a",
+"#f1f0f4",
+"#3a3345",
+"#9b6440"
+]
+},
+"09-25": {
+"titre": "Princess Bride",
+"annee": 1987,
+"couleur": "#b55826",
+"palette": [
+"#271211",
+"#703825",
+"#b55826",
+"#d6934a",
+"#daba96"
+]
+},
+"09-26": {
+"titre": "Bienvenue dans la jungle",
+"annee": 2003,
+"couleur": "#e69017",
+"palette": [
+"#dddddb",
+"#e69017",
+"#bebbb5",
+"#242322",
+"#77746f"
+]
+},
+"09-27": {
+"titre": "Lolita",
+"annee": 1997,
+"couleur": "#c5763c",
+"palette": [
+"#faf9f6",
+"#dab888",
+"#efdcc1",
+"#c5763c",
+"#a47b4e"
+]
+},
+"09-28": {
+"titre": "Totally Killer",
+"annee": 2023,
+"couleur": "#e9ef33",
+"palette": [
+"#21174d",
+"#6b77c3",
+"#debeb0",
+"#a76a70",
+"#e9ef33"
+]
+},
+"09-29": {
+"titre": "Goal ! : Naissance d'un prodige",
+"annee": 2005,
+"couleur": "#e39837",
+"palette": [
+"#1d1410",
+"#e39837",
+"#904d2a",
+"#edca72",
+"#d0ccc6"
+]
+},
+"09-30": {
+"titre": "Barbie dans Casse-noisette",
+"annee": 2001,
+"couleur": "#bb2443",
+"palette": [
+"#be6e9b",
+"#bb2443",
+"#a5a4cf",
+"#c18a69",
+"#f2d4ca"
+]
+},
+"10-01": {
+"titre": "Call Me by Your Name",
+"annee": 2017,
+"couleur": "#0266af",
+"palette": [
+"#0266af",
+"#684341",
+"#1f181a",
+"#d0d2d4",
+"#848284"
+]
+},
+"10-02": {
+"titre": "Thor : Ragnarok",
+"annee": 2017,
+"couleur": "#c7602d",
+"palette": [
+"#323233",
+"#317432",
+"#dcb846",
+"#c7602d",
+"#6aabb6"
+]
+},
+"10-03": {
+"titre": "Une femme en jeu",
+"annee": 2024,
+"couleur": "#ec852e",
+"palette": [
+"#312523",
+"#ebbc8b",
+"#814538",
+"#c35527",
+"#ec852e"
+]
+},
+"10-04": {
+"titre": "Blade Runner 2049",
+"annee": 2017,
+"couleur": "#da320a",
+"palette": [
+"#1c1a1a",
+"#da320a",
+"#795f47",
+"#88110b",
+"#73a6a6"
+]
+},
+"10-05": {
+"titre": "When Evil Lurks",
+"annee": 2023,
+"couleur": "#c52f23",
+"palette": [
+"#070000",
+"#c52f23",
+"#941d17",
+"#330303",
+"#5e0509"
+]
+},
+"10-06": {
+"titre": "Roofman",
+"annee": 2025,
+"couleur": "#fcc931",
+"palette": [
+"#fcc931",
+"#343b54",
+"#bdb4aa",
+"#bb7c5d",
+"#d5443d"
+]
+},
+"10-07": {
+"titre": "Boogie Nights",
+"annee": 1997,
+"couleur": "#b82f0e",
+"palette": [
+"#18161b",
+"#454253",
+"#bfc2c4",
+"#9d813c",
+"#b82f0e"
+]
+},
+"10-08": {
+"titre": "Tron : Ares",
+"annee": 2025,
+"couleur": "#df4526",
+"palette": [
+"#150c09",
+"#8b6d5e",
+"#e4c6b6",
+"#df4526",
+"#661910"
+]
+},
+"10-09": {
+"titre": "L'Étrange Noël de monsieur Jack",
+"annee": 1993,
+"couleur": "#205e9c",
+"palette": [
+"#050307",
+"#2e344e",
+"#205e9c",
+"#5087ae",
+"#a4bece"
+]
+},
+"10-10": {
+"titre": "Kill Bill : Volume 1",
+"annee": 2003,
+"couleur": "#fee317",
+"palette": [
+"#fee317",
+"#e2b148",
+"#080605",
+"#bd976f",
+"#715c4d"
+]
+},
+"10-11": {
+"titre": "Massacre à la tronçonneuse",
+"annee": 1974,
+"couleur": "#e95e12",
+"palette": [
+"#7b220d",
+"#b83918",
+"#e95e12",
+"#350d03",
+"#f89608"
+]
+},
+"10-12": {
+"titre": "Les Trolls 3",
+"annee": 2023,
+"couleur": "#d14165",
+"palette": [
+"#d14165",
+"#2d161f",
+"#e7b876",
+"#733f7d",
+"#4a6b5b"
+]
+},
+"10-13": {
+"titre": "Red",
+"annee": 2010,
+"couleur": "#d7891c",
+"palette": [
+"#180c08",
+"#5b1f14",
+"#aa3715",
+"#d6b082",
+"#d7891c"
+]
+},
+"10-14": {
+"titre": "Fantastic Mr. Fox",
+"annee": 2009,
+"couleur": "#c37f27",
+"palette": [
+"#1d0d09",
+"#63170b",
+"#59472a",
+"#c37f27",
+"#b4a591"
+]
+},
+"10-15": {
+"titre": "Le Dictateur",
+"annee": 1940,
+"couleur": "#c20b08",
+"palette": [
+"#c79d7b",
+"#191210",
+"#734d38",
+"#c20b08",
+"#f4e9dd"
+]
+},
+"10-16": {
+"titre": "John Wick",
+"annee": 2014,
+"couleur": "#e80c10",
+"palette": [
+"#e80c10",
+"#0a144e",
+"#762c45",
+"#ae2935",
+"#462349"
+]
+},
+"10-17": {
+"titre": "Birdman",
+"annee": 2014,
+"couleur": "#c50017",
+"palette": [
+"#c50017",
+"#0a0301",
+"#8e0714",
+"#5a070f",
+"#300709"
+]
+},
+"10-18": {
+"titre": "Killers of the Flower Moon",
+"annee": 2023,
+"couleur": "#c34f28",
+"palette": [
+"#19191a",
+"#52382e",
+"#a76343",
+"#d1a876",
+"#c34f28"
+]
+},
+"10-19": {
+"titre": "Lucy Shimmers and the Prince of Peace",
+"annee": 2020,
+"couleur": "#d95f1d",
+"palette": [
+"#5fc6da",
+"#d3f0f2",
+"#3786aa",
+"#d95f1d",
+"#86452e"
+]
+},
+"10-20": {
+"titre": "Dilwale Dulhania Le Jayenge",
+"annee": 1995,
+"couleur": "#f5d42b",
+"palette": [
+"#f5d42b",
+"#22170c",
+"#c35a21",
+"#999434",
+"#f1edea"
+]
+},
+"10-21": {
+"titre": "Sisu : Le Chemin de la vengeance",
+"annee": 2025,
+"couleur": "#e6af26",
+"palette": [
+"#23120f",
+"#683321",
+"#e6af26",
+"#b78c57",
+"#bd621f"
+]
+},
+"10-22": {
+"titre": "Venom : The Last Dance",
+"annee": 2024,
+"couleur": "#dd6824",
+"palette": [
+"#312929",
+"#72473b",
+"#a6512f",
+"#dd6824",
+"#f6c877"
+]
+},
+"10-23": {
+"titre": "Bugonia",
+"annee": 2025,
+"couleur": "#cb8725",
+"palette": [
+"#7e2017",
+"#ab603a",
+"#e0af7b",
+"#eeddc5",
+"#cb8725"
+]
+},
+"10-24": {
+"titre": "Le Roi lion 2 : L'Honneur de la tribu",
+"annee": 1998,
+"couleur": "#e0712e",
+"palette": [
+"#b63c1a",
+"#e0712e",
+"#f1b965",
+"#622417",
+"#c58152"
+]
+},
+"10-25": {
+"titre": "Les Sentiers de la gloire",
+"annee": 1957,
+"couleur": "#dab877",
+"palette": [
+"#141619",
+"#dab877",
+"#41382b",
+"#735c39",
+"#c48045"
+]
+},
+"10-26": {
+"titre": "StartUp",
+"annee": 2024,
+"couleur": "#e2b548",
+"palette": [
+"#000000",
+"#e2b548",
+"#4b3a1e",
+"#120d07",
+"#a48545"
+]
+},
+"10-27": {
+"titre": "Les Indestructibles",
+"annee": 2004,
+"couleur": "#be4032",
+"palette": [
+"#1d0c0a",
+"#61241e",
+"#be4032",
+"#cc8148",
+"#dfbe87"
+]
+},
+"10-28": {
+"titre": "Stargate : La porte des étoiles",
+"annee": 1994,
+"couleur": "#d15e37",
+"palette": [
+"#07070c",
+"#43478e",
+"#d15e37",
+"#d7cfd7",
+"#773a41"
+]
+},
+"10-29": {
+"titre": "Army of Thieves",
+"annee": 2021,
+"couleur": "#ea6c20",
+"palette": [
+"#202c45",
+"#33bdc5",
+"#ea6c20",
+"#417178",
+"#a97952"
+]
+},
+"10-30": {
+"titre": "Doctor Sleep",
+"annee": 2019,
+"couleur": "#df2510",
+"palette": [
+"#df2510",
+"#8f1609",
+"#1e0504",
+"#3d0d0c",
+"#5a0c06"
+]
+},
+"10-31": {
+"titre": "28 Jours plus tard",
+"annee": 2002,
+"couleur": "#de0f03",
+"palette": [
+"#810a08",
+"#de0f03",
+"#b10b06",
+"#5b0a09",
+"#1a0707"
+]
+},
+"11-01": {
+"titre": "Overlord",
+"annee": 2018,
+"couleur": "#c10518",
+"palette": [
+"#010000",
+"#c10518",
+"#850813",
+"#45090f",
+"#180709"
+]
+},
+"11-02": {
+"titre": "La Conquête de l'Ouest",
+"annee": 1962,
+"couleur": "#ac724e",
+"palette": [
+"#dbe7ee",
+"#af968f",
+"#544335",
+"#ac724e",
+"#e3b587"
+]
+},
+"11-03": {
+"titre": "Carrie au bal du diable",
+"annee": 1976,
+"couleur": "#f71608",
+"palette": [
+"#070000",
+"#f71608",
+"#440506",
+"#8e0b09",
+"#f76608"
+]
+},
+"11-04": {
+"titre": "Invasion Los Angeles",
+"annee": 1988,
+"couleur": "#c3442c",
+"palette": [
+"#f0edf1",
+"#42213f",
+"#c3442c",
+"#772e35",
+"#9c8a9d"
+]
+},
+"11-05": {
+"titre": "Snoopy et les Peanuts : Le film",
+"annee": 2015,
+"couleur": "#fdc206",
+"palette": [
+"#fdc206",
+"#ecb086",
+"#ba6536",
+"#dbd8d3",
+"#352523"
+]
+},
+"11-06": {
+"titre": "Zathura : Une aventure spatiale",
+"annee": 2005,
+"couleur": "#488fcb",
+"palette": [
+"#15141a",
+"#488fcb",
+"#764238",
+"#d4b5aa",
+"#374967"
+]
+},
+"11-07": {
+"titre": "Exit Protocol",
+"annee": 2025,
+"couleur": "#e9ca24",
+"palette": [
+"#5d4b3a",
+"#2b221d",
+"#9d846e",
+"#e9ca24",
+"#dad5cd"
+]
+},
+"11-08": {
+"titre": "Le Grinch",
+"annee": 2018,
+"couleur": "#7eb238",
+"palette": [
+"#7eb238",
+"#b6d631",
+"#d16834",
+"#3c431a",
+"#cfcbbc"
+]
+},
+"11-09": {
+"titre": "Jeu d'enfant",
+"annee": 1988,
+"couleur": "#1f23bd",
+"palette": [
+"#160d13",
+"#b77678",
+"#371f7f",
+"#2e214f",
+"#1f23bd"
+]
+},
+"11-10": {
+"titre": "Spirited",
+"annee": 2022,
+"couleur": "#9f0f04",
+"palette": [
+"#0c1b18",
+"#225f40",
+"#9f0f04",
+"#56190e",
+"#bc936c"
+]
+},
+"11-11": {
+"titre": "Running Man",
+"annee": 2025,
+"couleur": "#ed0014",
+"palette": [
+"#ed0014",
+"#d00411",
+"#53212d",
+"#701c21",
+"#73707d"
+]
+},
+"11-12": {
+"titre": "Noëlle",
+"annee": 2019,
+"couleur": "#b60509",
+"palette": [
+"#f7f5f3",
+"#b60509",
+"#582e1f",
+"#ce8a6c",
+"#d6bcb3"
+]
+},
+"11-13": {
+"titre": "Les Nerfs à vif",
+"annee": 1991,
+"couleur": "#5076b1",
+"palette": [
+"#0b1215",
+"#3a495a",
+"#5076b1",
+"#939cb8",
+"#dae0ef"
+]
+},
+"11-14": {
+"titre": "Le Voyage d'Arlo",
+"annee": 2015,
+"couleur": "#055b82",
+"palette": [
+"#0c3b61",
+"#182946",
+"#055b82",
+"#143145",
+"#137f95"
+]
+},
+"11-15": {
+"titre": "L'Étoile de Noël",
+"annee": 2017,
+"couleur": "#2c55d6",
+"palette": [
+"#2c55d6",
+"#6280d6",
+"#4b3428",
+"#946835",
+"#b1a49d"
+]
+},
+"11-16": {
+"titre": "Green Book : Sur les routes du Sud",
+"annee": 2018,
+"couleur": "#429caf",
+"palette": [
+"#429caf",
+"#d7ebed",
+"#3f5560",
+"#bb9f82",
+"#463633"
+]
+},
+"11-17": {
+"titre": "La Petite Sirène",
+"annee": 1989,
+"couleur": "#2bb8e9",
+"palette": [
+"#218fbc",
+"#2bb8e9",
+"#145987",
+"#6bdbfb",
+"#dbf6fc"
+]
+},
+"11-18": {
+"titre": "Hunger Games : La Révolte - Partie 2",
+"annee": 2015,
+"couleur": "#c5340e",
+"palette": [
+"#100504",
+"#c5340e",
+"#58130c",
+"#e3882f",
+"#f2d066"
+]
+},
+"11-19": {
+"titre": "Benjamin Gates et le Trésor des Templiers",
+"annee": 2004,
+"couleur": "#f1bd33",
+"palette": [
+"#0c0502",
+"#f1bd33",
+"#c5762a",
+"#552d1a",
+"#f9e795"
+]
+},
+"11-20": {
+"titre": "L'Odyssée de Pi",
+"annee": 2012,
+"couleur": "#ed9526",
+"palette": [
+"#ed9526",
+"#f7d56c",
+"#b37340",
+"#ecd3a0",
+"#664034"
+]
+},
+"11-21": {
+"titre": "Volt, star malgré lui",
+"annee": 2008,
+"couleur": "#d94227",
+"palette": [
+"#a32326",
+"#d94227",
+"#f69d28",
+"#d6c2b2",
+"#43362e"
+]
+},
+"11-22": {
+"titre": "Star Trek : Premier contact",
+"annee": 1996,
+"couleur": "#cb4d1c",
+"palette": [
+"#130f14",
+"#733135",
+"#cb4d1c",
+"#8f9ab3",
+"#dd9757"
+]
+},
+"11-23": {
+"titre": "Glass Onion : Une histoire à couteaux tirés",
+"annee": 2022,
+"couleur": "#1c5bba",
+"palette": [
+"#1c5bba",
+"#b99376",
+"#4d3828",
+"#7fbae7",
+"#355c75"
+]
+},
+"11-24": {
+"titre": "Le Fondateur",
+"annee": 2016,
+"couleur": "#eca110",
+"palette": [
+"#c5291f",
+"#b5261e",
+"#eca110",
+"#dc7917",
+"#1f1812"
+]
+},
+"11-25": {
+"titre": "Les Croods 2 : Une nouvelle ère",
+"annee": 2020,
+"couleur": "#329ae0",
+"palette": [
+"#329ae0",
+"#3d3e42",
+"#a6c3bf",
+"#c07d5d",
+"#96be55"
+]
+},
+"11-26": {
+"titre": "Star Trek IV : Retour sur Terre",
+"annee": 1986,
+"couleur": "#ea3b28",
+"palette": [
+"#ea3b28",
+"#8c1c28",
+"#70224c",
+"#321312",
+"#c39063"
+]
+},
+"11-27": {
+"titre": "My Girl",
+"annee": 1991,
+"couleur": "#c3754c",
+"palette": [
+"#fbece6",
+"#f5ba97",
+"#c3754c",
+"#a2a983",
+"#120b09"
+]
+},
+"11-28": {
+"titre": "Joyeux Noël Shrek !",
+"annee": 2007,
+"couleur": "#cf1406",
+"palette": [
+"#cf1406",
+"#c4c1b8",
+"#849cf3",
+"#543e2a",
+"#bfac1e"
+]
+},
+"11-29": {
+"titre": "Gantz, Au commencement",
+"annee": 2010,
+"couleur": "#b50101",
+"palette": [
+"#030308",
+"#0e2440",
+"#b50101",
+"#246f92",
+"#bcc3c0"
+]
+},
+"11-30": {
+"titre": "Misery",
+"annee": 1990,
+"couleur": "#e03933",
+"palette": [
+"#def1de",
+"#090707",
+"#e03933",
+"#82231e",
+"#958980"
+]
+},
+"12-01": {
+"titre": "Dernières heures à Denver",
+"annee": 1995,
+"couleur": "#d85b0f",
+"palette": [
+"#020101",
+"#d85b0f",
+"#411c0a",
+"#8b350e",
+"#f39310"
+]
+},
+"12-02": {
+"titre": "Y a-t-il un flic pour sauver la reine ?",
+"annee": 1988,
+"couleur": "#8bc6e6",
+"palette": [
+"#8bc6e6",
+"#2d313a",
+"#b0d7ed",
+"#746b6a",
+"#d0b6a1"
+]
+},
+"12-03": {
+"titre": "Black Swan",
+"annee": 2010,
+"couleur": "#c58c69",
+"palette": [
+"#080505",
+"#c6c4bc",
+"#615f54",
+"#c58c69",
+"#5f3d26"
+]
+},
+"12-04": {
+"titre": "Les Incognitos",
+"annee": 2019,
+"couleur": "#daa518",
+"palette": [
+"#daa518",
+"#16161c",
+"#aab39d",
+"#ca7653",
+"#645051"
+]
+},
+"12-05": {
+"titre": "Will Hunting",
+"annee": 1997,
+"couleur": "#c0850f",
+"palette": [
+"#141212",
+"#c0850f",
+"#4a3a22",
+"#89530f",
+"#b39d71"
+]
+},
+"12-06": {
+"titre": "Wonka",
+"annee": 2023,
+"couleur": "#d4513c",
+"palette": [
+"#e29860",
+"#823535",
+"#d4513c",
+"#251016",
+"#ecc5aa"
+]
+},
+"12-07": {
+"titre": "Ocean's Eleven",
+"annee": 2001,
+"couleur": "#db662a",
+"palette": [
+"#040000",
+"#db662a",
+"#892314",
+"#470d0a",
+"#efc79b"
+]
+},
+"12-08": {
+"titre": "La Princesse et la Grenouille",
+"annee": 2009,
+"couleur": "#175296",
+"palette": [
+"#175296",
+"#68afd3",
+"#120d1c",
+"#bb876f",
+"#d7bc5f"
+]
+},
+"12-09": {
+"titre": "Yes Man",
+"annee": 2008,
+"couleur": "#28b2e6",
+"palette": [
+"#a8dbef",
+"#28b2e6",
+"#387946",
+"#6c9384",
+"#495772"
+]
+},
+"12-10": {
+"titre": "Big Fish",
+"annee": 2003,
+"couleur": "#eeda39",
+"palette": [
+"#c9ddea",
+"#79bde8",
+"#eeda39",
+"#989231",
+"#484e3d"
+]
+},
+"12-11": {
+"titre": "Lawrence d'Arabie",
+"annee": 1962,
+"couleur": "#e19b33",
+"palette": [
+"#bc5227",
+"#e19b33",
+"#6f1e13",
+"#0f0301",
+"#eac68b"
+]
+},
+"12-12": {
+"titre": "Je suis une légende",
+"annee": 2007,
+"couleur": "#c59141",
+"palette": [
+"#0b0a07",
+"#c59141",
+"#805024",
+"#3e2a18",
+"#e5d5af"
+]
+},
+"12-13": {
+"titre": "Star Wars : Les Derniers Jedi",
+"annee": 2017,
+"couleur": "#a61f1b",
+"palette": [
+"#e9e8e7",
+"#190a10",
+"#571015",
+"#a61f1b",
+"#b87f7a"
+]
+},
+"12-14": {
+"titre": "Impitoyable",
+"annee": 2023,
+"couleur": "#f34e0d",
+"palette": [
+"#101010",
+"#f34e0d",
+"#46362b",
+"#dab28c",
+"#a14920"
+]
+},
+"12-15": {
+"titre": "Autant en emporte le vent",
+"annee": 1939,
+"couleur": "#c24616",
+"palette": [
+"#0f0d0a",
+"#c24616",
+"#5b2b1c",
+"#d8986f",
+"#e49a2b"
+]
+},
+"12-16": {
+"titre": "Wonder Woman 1984",
+"annee": 2020,
+"couleur": "#b74422",
+"palette": [
+"#b74422",
+"#322021",
+"#8ce6c9",
+"#e4c63e",
+"#61e661"
+]
+},
+"12-17": {
+"titre": "Témoin à charge",
+"annee": 1957,
+"couleur": "#9f2b21",
+"palette": [
+"#9f2b21",
+"#120d0c",
+"#b09570",
+"#e6e1db",
+"#db3722"
+]
+},
+"12-18": {
+"titre": "La Vie rêvée de Walter Mitty",
+"annee": 2013,
+"couleur": "#60b4dc",
+"palette": [
+"#11181f",
+"#36596a",
+"#60b4dc",
+"#a1adaf",
+"#8f6345"
+]
+},
+"12-19": {
+"titre": "Hero",
+"annee": 2002,
+"couleur": "#b94e1b",
+"palette": [
+"#060201",
+"#5b341a",
+"#dda24b",
+"#b94e1b",
+"#e8d8c1"
+]
+},
+"12-20": {
+"titre": "The Brutalist",
+"annee": 2024,
+"couleur": "#ad622e",
+"palette": [
+"#20404d",
+"#ad622e",
+"#648186",
+"#6a3016",
+"#e7d6ac"
+]
+},
+"12-21": {
+"titre": "Tout sauf toi",
+"annee": 2023,
+"couleur": "#4193c8",
+"palette": [
+"#cbccc8",
+"#a17659",
+"#78a0b9",
+"#363941",
+"#4193c8"
+]
+},
+"12-22": {
+"titre": "Babylon",
+"annee": 2022,
+"couleur": "#ef811c",
+"palette": [
+"#95360d",
+"#c35d1d",
+"#68230f",
+"#ef811c",
+"#320e05"
+]
+},
+"12-23": {
+"titre": "3 Idiots",
+"annee": 2009,
+"couleur": "#ecd864",
+"palette": [
+"#ecd864",
+"#a75027",
+"#2b2b2a",
+"#82841c",
+"#bac2b9"
+]
+},
+"12-24": {
+"titre": "Mad Max 2 : Le Défi",
+"annee": 1981,
+"couleur": "#fabd3f",
+"palette": [
+"#320e29",
+"#fabd3f",
+"#743033",
+"#d76633",
+"#fbe996"
+]
+},
+"12-25": {
+"titre": "Soul",
+"annee": 2020,
+"couleur": "#e2b66f",
+"palette": [
+"#e2b66f",
+"#f5eccf",
+"#dbbcd4",
+"#528fca",
+"#2e2423"
+]
+},
+"12-26": {
+"titre": "À contre-sens 2",
+"annee": 2024,
+"couleur": "#3c7c9f",
+"palette": [
+"#1a1c3d",
+"#643f45",
+"#3c7c9f",
+"#a76559",
+"#ebbd83"
+]
+},
+"12-27": {
+"titre": "Traffic",
+"annee": 2000,
+"couleur": "#c78835",
+"palette": [
+"#15160d",
+"#c78835",
+"#5a391b",
+"#a14c19",
+"#e0bf8d"
+]
+},
+"12-28": {
+"titre": "La mort éclipse le Cangaço",
+"annee": 1960,
+"couleur": "#eccf2a",
+"palette": [
+"#eccf2a",
+"#5c361c",
+"#99541f",
+"#c49a31",
+"#2b8aa8"
+]
+},
+"12-29": {
+"titre": "La Dernière Marche",
+"annee": 1995,
+"couleur": "#d47e30",
+"palette": [
+"#110707",
+"#602a1d",
+"#d47e30",
+"#f5c75d",
+"#f7efcb"
+]
+},
+"12-30": {
+"titre": "Happy Ending",
+"annee": 2025,
+"couleur": "#ce7233",
+"palette": [
+"#ce7233",
+"#dd9861",
+"#3b1c09",
+"#864f25",
+"#f2e2da"
+]
+},
+"12-31": {
+"titre": "Black Snake Moan",
+"annee": 2006,
+"couleur": "#e4800d",
+"palette": [
+"#070504",
+"#e4800d",
+"#f3ca17",
+"#ede4d6",
+"#80532f"
+]
+}
+}
